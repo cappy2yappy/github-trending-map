@@ -1,36 +1,137 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GitHub Trending Map 🗺️
 
-## Getting Started
+**Live Demo:** [Coming soon - Vercel deployment pending]
 
-First, run the development server:
+Visualize trending GitHub repositories by contributor location in real-time.
+
+## Features
+
+- **Interactive Map:** See trending repos plotted by where contributors are located
+- **Real-Time Data:** Fetches latest trending repos from GitHub API
+- **Filters:**
+  - Timeframe: Today, This Week, This Month
+  - Language: JavaScript, TypeScript, Python, Go, Rust, Java, C++, Ruby, PHP, and more
+- **Rich Popups:** Click any marker to see:
+  - Repo name and owner
+  - Description
+  - Star count
+  - Primary language
+  - Direct link to GitHub
+- **Responsive Design:** Works on desktop and mobile
+- **Auto-updating:** Data refreshes every hour
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Map:** Leaflet + React Leaflet
+- **Styling:** Tailwind CSS
+- **API:** GitHub REST API
+- **Deployment:** Vercel
+
+## How It Works
+
+1. **GitHub API:** Fetches trending repos using search API filtered by creation date and star count
+2. **Contributor Locations:** Pulls top contributors for each repo and geocodes their locations
+3. **Mapping:** Uses Leaflet to plot repos on an interactive world map
+4. **Caching:** API responses cached for 1 hour to stay within rate limits
+
+## Local Development
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploy to Vercel
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### One-Click Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/cappy2yappy/github-trending-map)
 
-## Learn More
+### Manual Deploy
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+# Install Vercel CLI
+npm i -g vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Deploy
+vercel
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Revenue Potential
 
-## Deploy on Vercel
+### Monetization Strategies
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Sponsored Repos** - Companies pay $50-200/week to feature their repo
+2. **API Access** - Historical trending data API at $29/mo (target: 50 users = $1,450/mo)
+3. **Premium Features:**
+   - Custom alerts ("notify me when X language trends")
+   - Advanced filters (framework, company, team size)
+   - Export trending reports
+   - Historical trend analysis
+4. **Job Board** - "Hire contributors from trending repos" at $99/post
+5. **Newsletter** - Weekly trending roundup with sponsor slots at $500/week
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Conservative Year 1:** $3K-5K/month
+
+## Marketing Launch Plan
+
+### Week 1: Launch
+- Post on HackerNews (Show HN: GitHub Trending Map)
+- Submit to ProductHunt
+- Share on r/programming, r/webdev, r/github
+- Tweet with screenshots
+
+### Week 2-4: Growth
+- Reach out to tech influencers on Twitter
+- Write blog post: "What the GitHub trending map reveals about global development"
+- Submit to newsletters (Hacker Newsletter, JavaScript Weekly, etc.)
+
+### Month 2: Monetization
+- Add "Sponsor a Repo" feature
+- Start newsletter (collect emails from day 1)
+- Launch API access (freemium model)
+
+### Month 3: Scale
+- Job board feature
+- Advanced filters
+- Mobile app (React Native using same codebase)
+
+## Future Features
+
+- [ ] Filter by organization/company
+- [ ] "My repos" - highlight repos you've starred/contributed to
+- [ ] Heatmap mode (density of trending activity)
+- [ ] Time-lapse (watch trending repos over time)
+- [ ] GitHub OAuth (personalized experience)
+- [ ] Trending developers (not just repos)
+- [ ] Compare: This week vs last week trending
+- [ ] Mobile app
+- [ ] Browser extension
+- [ ] Slack/Discord bot notifications
+
+## Why This Will Go Viral
+
+1. **Built-in Audience:** 100M+ developers on GitHub
+2. **Natural Discovery:** Devs love sharing cool visualizations
+3. **Screenshot-Worthy:** Beautiful map = easy to share on Twitter
+4. **Low Competition:** No good visualization tool exists for GitHub trending
+5. **SEO Gold:** "GitHub trending" gets massive search volume
+6. **Network Effects:** "My repo is trending!" → screenshot → viral loop
+
+## License
+
+MIT
+
+## Built By
+
+[Laibyrinth](https://laibyrinth.com) - AI training and development
+
+---
+
+**Star this repo if you find it useful!** ⭐
